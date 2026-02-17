@@ -14,11 +14,11 @@ npm run build
 
 ### 1. Input Component
 
-![Text Input](./screenshots/input.png) 
+![Text Input](./screenshots/Input.png) 
 
 ### 2. Toast Component
 
-![Text Input](./screenshots/interactiveToast.png) 
+![Text Input](./screenshots/InteractiveToast.png) 
 
 ![Text Input](./screenshots/ErrorToast.png) 
 ### 3. Sidebar Menu Component
